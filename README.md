@@ -1,1 +1,1 @@
-"# Discord Token Controller" 
+# Discord Token Controller
